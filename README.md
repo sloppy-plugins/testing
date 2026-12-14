@@ -325,7 +325,7 @@ to test a Windows/Linux native Sloppy window. Actual GUI-side proposals, dismiss
 connection errors, and recovery are covered by Sloppy's native regression suites;
 the standalone tests do not impersonate that GUI through another session.
 
-Author: Marat Abdullin <ma@xrlt.net>.
+Author: Marat Abdullin <sloppy@xslc.org>.
 
 ## Install through Sloppy Settings
 
